@@ -1,29 +1,33 @@
-import AnimatedSection from '@/components/ui/AnimatedSection'
-import SectionHeader from '@/components/ui/SectionHeader'
-import { Code2, Zap, Target, Globe } from 'lucide-react'
+import AnimatedSection from "@/components/ui/AnimatedSection";
+import SectionHeader from "@/components/ui/SectionHeader";
+import { Code2, Zap, Target, Globe } from "lucide-react";
 
 const traits = [
   {
     icon: Code2,
-    label: 'Clean Code',
-    description: 'Emphasis on readable, maintainable, and well-structured code across every project.',
+    label: "Clean Code",
+    description:
+      "Emphasis on readable, maintainable, and well-structured code across every project.",
   },
   {
     icon: Zap,
-    label: 'Performance First',
-    description: 'Building fast, optimized applications that deliver an exceptional user experience.',
+    label: "Performance First",
+    description:
+      "Building fast, optimized applications that deliver an exceptional user experience.",
   },
   {
     icon: Target,
-    label: 'Detail-Oriented',
-    description: 'Precision in UI implementation, functionality, and the edge cases that matter.',
+    label: "Detail-Oriented",
+    description:
+      "Precision in UI implementation, functionality, and the edge cases that matter.",
   },
   {
     icon: Globe,
-    label: 'Shipping Real Products',
-    description: 'Focused on end-to-end delivery — from concept to deployed, live product.',
+    label: "Shipping Real Products",
+    description:
+      "Focused on end-to-end delivery — from concept to deployed, live product.",
   },
-]
+];
 
 /* ─── About ──────────────────────────────────────────────────────────── */
 export default function About() {
@@ -35,7 +39,6 @@ export default function About() {
     >
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
-
           {/* ── Left: Text content ─────────────────────────────────── */}
           <AnimatedSection direction="left">
             <SectionHeader
@@ -46,29 +49,43 @@ export default function About() {
 
             <div className="space-y-5 text-slate-400 text-base sm:text-[1.0625rem] leading-relaxed">
               <p>
-                I&apos;m a <span className="text-slate-200 font-medium">22-year-old full-stack developer</span>{' '}
-                from the Maribor area, Slovenia, currently completing my Bachelor&apos;s degree in
-                Computer Science and Information Technology at the University of Maribor.
+                I&apos;m a{" "}
+                <span className="text-slate-200 font-medium">
+                  {new Date().getFullYear() - 2003}-year-old full-stack
+                  developer
+                </span>{" "}
+                from the Maribor area, Slovenia, currently completing my
+                Bachelor&apos;s degree in Computer Science and Information
+                Technology at the University of Maribor.
               </p>
               <p>
-                My focus is on building{' '}
-                <span className="text-slate-200 font-medium">modern, high-quality web applications</span>{' '}
-                — the kind that load fast, feel polished, and solve real problems. I care deeply
-                about clean UI, thoughtful architecture, and writing code that other developers
-                can maintain and build on.
+                My focus is on building{" "}
+                <span className="text-slate-200 font-medium">
+                  modern, high-quality web applications
+                </span>{" "}
+                — the kind that load fast, feel polished, and solve real
+                problems. I care deeply about clean UI, thoughtful architecture,
+                and writing code that other developers can maintain and build
+                on.
               </p>
               <p>
-                Whether working on a client-facing website or a full-stack application, I bring
-                a{' '}
-                <span className="text-slate-200 font-medium">strong problem-solving mindset</span>{' '}
-                and attention to detail to every part of the stack. I&apos;m actively looking for
-                international opportunities where I can grow, contribute, and ship meaningful products.
+                Whether working on a client-facing website or a full-stack
+                application, I bring a{" "}
+                <span className="text-slate-200 font-medium">
+                  strong problem-solving mindset
+                </span>{" "}
+                and attention to detail to every part of the stack. I&apos;m
+                actively looking for international opportunities where I can
+                grow, contribute, and ship meaningful products.
               </p>
             </div>
 
             {/* Status badge */}
             <div className="mt-8 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-emerald-400/20 bg-emerald-400/[0.06]">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+              <span
+                className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
+                aria-hidden="true"
+              />
               <span className="text-emerald-400 text-sm font-mono">
                 Open to international remote &amp; relocation roles
               </span>
@@ -93,7 +110,9 @@ export default function About() {
                     <h3 className="font-display font-semibold text-white text-base mb-2">
                       {label}
                     </h3>
-                    <p className="text-slate-500 text-sm leading-relaxed">{description}</p>
+                    <p className="text-slate-500 text-sm leading-relaxed">
+                      {description}
+                    </p>
                   </div>
                 </AnimatedSection>
               ))}
@@ -102,5 +121,5 @@ export default function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }
