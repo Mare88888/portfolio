@@ -3,17 +3,17 @@ import { Github, Linkedin, Mail } from 'lucide-react'
 const socialLinks = [
   {
     label: 'GitHub',
-    href: 'https://github.com/markolempl', // Update with your actual GitHub
+    href: 'https://github.com/Mare88888', // Updated with your actual GitHub
     icon: Github,
   },
   {
     label: 'LinkedIn',
-    href: 'https://linkedin.com/in/markolempl', // Update with your actual LinkedIn
+    href: 'https://www.linkedin.com/in/marko-lempl-067891ab/', // Updated with actual LinkedIn
     icon: Linkedin,
   },
   {
     label: 'Email',
-    href: 'mailto:marko.lempl@gmail.com', // Update with your actual email
+    href: 'mailto:marko.lempl4@gmail.com', // Update with your actual email
     icon: Mail,
   },
 ]

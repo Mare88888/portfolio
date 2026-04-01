@@ -11,12 +11,12 @@ const projects = [
     title: 'Car Detailing Business Website',
     description:
       'A premium dark-themed website for a local car detailing business. Features service packages with pricing tables, an image gallery, and embedded Google Maps integration. Designed and deployed with performance and conversion in mind.',
-    tags: ['Next.js', 'TailwindCSS', 'Google Maps', 'Vercel'],
-    tagColors: ['cyan', 'cyan', 'indigo', 'slate'] as const,
+    tags: ['Next.js', 'TailwindCSS', 'Google Maps', 'Vercel', 'Resend'],
+    tagColors: ['cyan', 'cyan', 'indigo', 'slate', 'orange'] as const,
     status: 'Live',
     statusColor: 'emerald',
-    githubUrl: 'https://github.com/markolempl', // placeholder
-    liveUrl: '#', // placeholder
+    githubUrl: 'https://github.com/Mare88888/car-detailing-website',
+    liveUrl: 'https://car-detailing-website-three-delta.vercel.app',
     accentColor: '#22D3EE',
     gradient: 'from-cyan-500/10 to-cyan-900/5',
   },
@@ -30,7 +30,7 @@ const projects = [
     tagColors: ['cyan', 'cyan', 'orange', 'slate'] as const,
     status: 'Live',
     statusColor: 'emerald',
-    githubUrl: 'https://github.com/markolempl', // placeholder
+    githubUrl: 'https://github.com/Mare88888/personal-trainer-website',
     liveUrl: '#', // placeholder
     accentColor: '#F97316',
     gradient: 'from-orange-500/10 to-orange-900/5',
@@ -45,7 +45,7 @@ const projects = [
     tagColors: ['cyan', 'indigo', 'indigo', 'indigo', 'green'] as const,
     status: 'In Progress',
     statusColor: 'amber',
-    githubUrl: 'https://github.com/markolempl', // placeholder
+    githubUrl: 'https://github.com/Mare88888/trainerapp',
     liveUrl: null,
     accentColor: '#818CF8',
     gradient: 'from-indigo-500/10 to-indigo-900/5',
@@ -92,14 +92,12 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
           {/* Status badge */}
           <div className="absolute top-4 right-4">
             <span
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono border ${
-                statusColors[project.statusColor as keyof typeof statusColors]
-              }`}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono border ${statusColors[project.statusColor as keyof typeof statusColors]
+                }`}
             >
               <span
-                className={`w-1.5 h-1.5 rounded-full ${
-                  project.statusColor === 'emerald' ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
-                }`}
+                className={`w-1.5 h-1.5 rounded-full ${project.statusColor === 'emerald' ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
+                  }`}
               />
               {project.status}
             </span>

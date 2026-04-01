@@ -22,9 +22,12 @@ const categories = [
     techs: [
       { name: 'C#', color: '#A179DC', bg: 'rgba(161,121,220,0.10)', abbr: 'C#' },
       { name: '.NET', color: '#512BD4', bg: 'rgba(81,43,212,0.10)', abbr: '.N' },
+      { name: 'Node.js', color: '#3C873A', bg: 'rgba(60,135,58,0.10)', abbr: 'Nd' },
       { name: 'Java', color: '#F89820', bg: 'rgba(248,152,32,0.10)', abbr: 'Ja' },
       { name: 'Kotlin', color: '#A97BFF', bg: 'rgba(169,123,255,0.10)', abbr: 'Kt' },
       { name: 'Python', color: '#3776AB', bg: 'rgba(55,118,171,0.10)', abbr: 'Py' },
+      { name: 'PostgreSQL', color: '#336791', bg: 'rgba(51,103,145,0.10)', abbr: 'Pg' },
+      { name: 'MongoDB', color: '#4DB33D', bg: 'rgba(77,179,61,0.10)', abbr: 'Mg' },
       { name: 'REST APIs', color: '#10B981', bg: 'rgba(16,185,129,0.08)', abbr: 'API' },
     ],
   },
@@ -33,6 +36,7 @@ const categories = [
     techs: [
       { name: 'GitHub', color: '#E6EDF3', bg: 'rgba(230,237,243,0.06)', abbr: 'GH' },
       { name: 'Vercel', color: '#FFFFFF', bg: 'rgba(255,255,255,0.06)', abbr: '△' },
+      { name: 'Docker', color: '#2496ED', bg: 'rgba(36,150,237,0.10)', abbr: 'Dk' },
     ],
   },
 ]

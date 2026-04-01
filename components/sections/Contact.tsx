@@ -10,22 +10,22 @@ import { Github, Linkedin, Mail, Send, CheckCircle2, AlertCircle, MapPin, Clock 
 const contactLinks = [
   {
     label: 'Email',
-    value: 'marko.lempl@gmail.com', // Update with your actual email
-    href: 'mailto:marko.lempl@gmail.com',
+    value: 'marko.lempl4@gmail.com', // Update with your actual email
+    href: 'mailto:marko.lempl4@gmail.com',
     icon: Mail,
     color: '#22D3EE',
   },
   {
     label: 'GitHub',
-    value: 'github.com/markolempl', // Update with your actual GitHub
-    href: 'https://github.com/markolempl',
+    value: 'github.com/Mare88888', // Update with your actual GitHub
+    href: 'https://github.com/Mare88888',
     icon: Github,
     color: '#E6EDF3',
   },
   {
     label: 'LinkedIn',
-    value: 'linkedin.com/in/markolempl', // Update with your actual LinkedIn
-    href: 'https://linkedin.com/in/markolempl',
+    value: 'linkedin.com/in/marko-lempl-067891ab', // Updated with your actual LinkedIn
+    href: 'https://www.linkedin.com/in/marko-lempl-067891ab/',
     icon: Linkedin,
     color: '#0A66C2',
   },
@@ -87,7 +87,7 @@ export default function Contact() {
       // Open mailto as reliable fallback
       const subject = encodeURIComponent(`Portfolio Contact — ${form.name}`)
       const body = encodeURIComponent(`Hi Marko,\n\n${form.message}\n\nBest,\n${form.name}\n${form.email}`)
-      window.open(`mailto:marko.lempl@gmail.com?subject=${subject}&body=${body}`, '_blank')
+      window.open(`mailto:marko.lempl4@gmail.com?subject=${subject}&body=${body}`, '_blank')
 
       setFormState('success')
       setForm({ name: '', email: '', message: '' })
@@ -391,10 +391,10 @@ export default function Contact() {
                     <p className="text-slate-700 text-xs text-center">
                       Your info is never stored or shared. Direct email:{' '}
                       <a
-                        href="mailto:marko.lempl@gmail.com"
+                        href="mailto:marko.lempl4@gmail.com"
                         className="text-slate-500 hover:text-accent transition-colors"
                       >
-                        marko.lempl@gmail.com
+                        marko.lempl4@gmail.com
                       </a>
                     </p>
                   </motion.form>
