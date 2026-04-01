@@ -31,6 +31,17 @@ const traits = [
 
 /* ─── About ──────────────────────────────────────────────────────────── */
 export default function About() {
+  const today = new Date();
+  const birthDate = new Date(2003, 4, 18); // Months are 0-indexed: 4 = May
+  let age = today.getFullYear() - birthDate.getFullYear();
+  const monthDiff = today.getMonth() - birthDate.getMonth();
+  const hasHadBirthdayThisYear =
+    monthDiff > 0 ||
+    (monthDiff === 0 && today.getDate() >= birthDate.getDate());
+  if (!hasHadBirthdayThisYear) {
+    age -= 1;
+  }
+
   return (
     <section
       id="about"
@@ -43,7 +54,7 @@ export default function About() {
           <AnimatedSection direction="left">
             <SectionHeader
               label="01 // About"
-              title="Who I Am"
+              title="Who Am I?"
               className="mb-8"
             />
 
@@ -51,8 +62,7 @@ export default function About() {
               <p>
                 I&apos;m a{" "}
                 <span className="text-slate-200 font-medium">
-                  {new Date().getFullYear() - 2003}-year-old full-stack
-                  developer
+                  {age}-year-old full-stack developer
                 </span>{" "}
                 from the Maribor area, Slovenia, currently completing my
                 Bachelor&apos;s degree in Computer Science and Information
