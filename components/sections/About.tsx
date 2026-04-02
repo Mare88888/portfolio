@@ -64,9 +64,9 @@ export default function About() {
                 <span className="text-slate-200 font-medium">
                   {age}-year-old software developer
                 </span>{" "}
-                from the Maribor area, Slovenia, currently completing my
-                Bachelor&apos;s degree in Computer Science and Information
-                Technology at the University of Maribor.
+                from the Maribor area, Slovenia, with a Bachelor&apos;s degree in
+                Computer Science and Information Technology from the University
+                of Maribor.
               </p>
               <p>
                 My focus is on building{" "}

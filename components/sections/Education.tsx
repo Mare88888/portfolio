@@ -76,7 +76,7 @@ export default function Education() {
                     <div className="w-1 h-1 rounded-full bg-slate-700" aria-hidden="true" />
                     <div className="flex items-center gap-2 text-slate-500 text-sm">
                       <Calendar size={13} className="text-slate-600" aria-hidden="true" />
-                      <span>Expected graduation: 2026</span>
+                      <span>Graduated: September 2025</span>
                     </div>
                   </div>
 
