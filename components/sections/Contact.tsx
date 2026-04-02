@@ -10,21 +10,21 @@ import { Github, Linkedin, Mail, Send, CheckCircle2, AlertCircle, MapPin, Clock 
 const contactLinks = [
   {
     label: 'Email',
-    value: 'marko.lempl4@gmail.com', // Update with your actual email
+    value: 'marko.lempl4@gmail.com',
     href: 'mailto:marko.lempl4@gmail.com',
     icon: Mail,
     color: '#22D3EE',
   },
   {
     label: 'GitHub',
-    value: 'github.com/Mare88888', // Update with your actual GitHub
+    value: 'github.com/Mare88888',
     href: 'https://github.com/Mare88888',
     icon: Github,
     color: '#E6EDF3',
   },
   {
     label: 'LinkedIn',
-    value: 'linkedin.com/in/marko-lempl-067891ab', // Updated with your actual LinkedIn
+    value: 'linkedin.com/in/marko-lempl-067891ab',
     href: 'https://www.linkedin.com/in/marko-lempl-067891ab/',
     icon: Linkedin,
     color: '#0A66C2',

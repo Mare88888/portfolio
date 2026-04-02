@@ -227,8 +227,8 @@ export default function Navbar() {
               {/* Download CV in drawer */}
               <div className="px-4 pb-6">
                 <a
-                  href="/Marko%20Lempl_CV_english.pdf"
-                  download="Marko Lempl_CV_english.pdf"
+                  href="/Marko_Lempl_CV_english.pdf"
+                  download="Marko_Lempl_CV_english.pdf"
                   className="flex items-center justify-center gap-2 w-full h-11 px-6 text-sm font-medium rounded-lg bg-accent text-dark-bg hover:bg-cyan-300 transition-all duration-200"
                 >
                   <Download size={15} aria-hidden="true" />

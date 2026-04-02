@@ -180,7 +180,7 @@ export default function Projects() {
               subtitle="A selection of projects — from real client work to personal explorations."
             />
             <a
-              href="https://github.com/markolempl"
+              href="https://github.com/Mare88888"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-accent transition-colors duration-200 shrink-0 self-start sm:self-auto"

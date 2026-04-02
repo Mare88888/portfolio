@@ -62,7 +62,7 @@ export default function About() {
               <p>
                 I&apos;m a{" "}
                 <span className="text-slate-200 font-medium">
-                  {age}-year-old full-stack developer
+                  {age}-year-old software developer
                 </span>{" "}
                 from the Maribor area, Slovenia, currently completing my
                 Bachelor&apos;s degree in Computer Science and Information
