@@ -108,7 +108,7 @@ export default function Hero() {
           variants={item}
           className="font-mono text-accent/80 text-sm sm:text-base tracking-[0.2em] uppercase mb-6"
         >
-          ── Junior Software Developer ──
+          Junior Software Developer
         </motion.p>
 
         {/* Positioning statement */}
