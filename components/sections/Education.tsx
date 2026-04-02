@@ -106,30 +106,26 @@ export default function Education() {
                   </div>
                 </div>
 
-                {/* ── Right: Decorative FERI logo area ───────────── */}
+                {/* ── Right: University image area ────────────────── */}
                 <div className="hidden lg:flex flex-col items-center justify-start pt-2">
                   <div
-                    className="w-28 h-28 rounded-2xl flex items-center justify-center"
+                    className="w-56 h-56 rounded-2xl flex items-center justify-center p-2"
                     style={{
                       background:
-                        'radial-gradient(circle at center, rgba(34,211,238,0.12), rgba(129,140,248,0.08))',
-                      border: '1px solid rgba(34,211,238,0.12)',
+                        'radial-gradient(circle at center, rgba(255,255,255,0.08), rgba(255,255,255,0.03))',
+                      border: '1px solid rgba(255,255,255,0.12)',
                     }}
-                    aria-hidden="true"
                   >
-                    <div className="text-center">
-                      <p className="font-display font-black text-3xl text-gradient leading-none">
-                        UM
-                      </p>
-                      <p className="font-mono text-[0.6rem] text-slate-600 tracking-widest uppercase mt-1">
-                        FERI
-                      </p>
-                    </div>
+                    <img
+                      src="/Feri.png"
+                      alt="University of Maribor"
+                      className="w-full h-full rounded-xl object-contain"
+                    />
                   </div>
 
                   {/* Status pill */}
                   <div className="mt-4 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-400/20">
-                    <span className="text-emerald-400 text-xs font-mono">In Progress</span>
+                    <span className="text-emerald-400 text-xs font-mono">Completed</span>
                   </div>
                 </div>
               </div>
