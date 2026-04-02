@@ -79,11 +79,10 @@ export default function Navbar() {
     <>
       <header
         role="banner"
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
-            ? 'bg-dark-bg/80 backdrop-blur-xl border-b border-white/[0.06]'
-            : 'bg-transparent'
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
+          ? 'bg-dark-bg/80 backdrop-blur-xl border-b border-white/[0.06]'
+          : 'bg-transparent'
+          }`}
       >
         <nav
           aria-label="Main navigation"
@@ -113,11 +112,10 @@ export default function Navbar() {
                     <a
                       href={link.href}
                       onClick={(e) => { e.preventDefault(); handleNavClick(link.href) }}
-                      className={`relative px-3 py-2 text-sm font-medium rounded-md transition-colors duration-200 ${
-                        isActive
-                          ? 'text-white'
-                          : 'text-slate-400 hover:text-slate-200'
-                      }`}
+                      className={`relative px-3 py-2 text-sm font-medium rounded-md transition-colors duration-200 ${isActive
+                        ? 'text-white'
+                        : 'text-slate-400 hover:text-slate-200'
+                        }`}
                       aria-current={isActive ? 'page' : undefined}
                     >
                       {link.label}
@@ -138,8 +136,8 @@ export default function Navbar() {
             {/* Desktop CTA */}
             <div className="hidden md:flex items-center gap-3">
               <a
-                href="/cv-marko-lempl.pdf" // Replace with actual CV link
-                download
+                href="/Marko_Lempl_CV_english.pdf"
+                download="Marko_Lempl_CV_english.pdf"
                 className="inline-flex items-center gap-2 h-9 px-4 text-sm font-medium rounded-lg border border-white/10 text-slate-300 hover:border-accent/40 hover:text-white hover:bg-accent/5 transition-all duration-200"
                 aria-label="Download CV"
               >
@@ -215,11 +213,10 @@ export default function Navbar() {
                     <a
                       href={link.href}
                       onClick={(e) => { e.preventDefault(); handleNavClick(link.href) }}
-                      className={`flex items-center gap-3 px-4 py-3 rounded-lg text-base font-medium transition-all duration-200 ${
-                        activeSection === link.href.replace('#', '')
-                          ? 'text-white bg-accent/10 border border-accent/20'
-                          : 'text-slate-400 hover:text-slate-200 hover:bg-white/[0.04]'
-                      }`}
+                      className={`flex items-center gap-3 px-4 py-3 rounded-lg text-base font-medium transition-all duration-200 ${activeSection === link.href.replace('#', '')
+                        ? 'text-white bg-accent/10 border border-accent/20'
+                        : 'text-slate-400 hover:text-slate-200 hover:bg-white/[0.04]'
+                        }`}
                     >
                       {link.label}
                     </a>
@@ -230,8 +227,8 @@ export default function Navbar() {
               {/* Download CV in drawer */}
               <div className="px-4 pb-6">
                 <a
-                  href="/cv-marko-lempl.pdf"
-                  download
+                  href="/Marko%20Lempl_CV_english.pdf"
+                  download="Marko Lempl_CV_english.pdf"
                   className="flex items-center justify-center gap-2 w-full h-11 px-6 text-sm font-medium rounded-lg bg-accent text-dark-bg hover:bg-cyan-300 transition-all duration-200"
                 >
                   <Download size={15} aria-hidden="true" />

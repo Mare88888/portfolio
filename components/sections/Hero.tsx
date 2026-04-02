@@ -40,7 +40,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      aria-label="Hero — Marko Lempl, Junior Full-Stack Developer"
+      aria-label="Hero — Marko Lempl, Junior Software Developer"
       className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4"
     >
       {/* ── Ambient Glow Orbs ──────────────────────────────────────── */}
@@ -108,7 +108,7 @@ export default function Hero() {
           variants={item}
           className="font-mono text-accent/80 text-sm sm:text-base tracking-[0.2em] uppercase mb-6"
         >
-          ── Junior Full-Stack Developer ──
+          ── Junior Software Developer ──
         </motion.p>
 
         {/* Positioning statement */}
@@ -149,7 +149,7 @@ export default function Hero() {
           className="flex items-center justify-center gap-3"
         >
           <a
-            href="https://github.com/markolempl"
+            href="https://github.com/Mare88888"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub profile"
@@ -158,7 +158,7 @@ export default function Hero() {
             <Github size={18} aria-hidden="true" />
           </a>
           <a
-            href="mailto:marko.lempl@gmail.com"
+            href="mailto:marko.lempl4@gmail.com"
             aria-label="Send email"
             className="flex items-center justify-center w-10 h-10 rounded-lg text-slate-500 hover:text-slate-200 hover:bg-white/[0.06] border border-transparent hover:border-white/[0.08] transition-all duration-200"
           >

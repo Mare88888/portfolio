@@ -34,12 +34,12 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://markolempl.dev'), // Update with your actual domain
 
   title: {
-    default: 'Marko Lempl — Junior Full-Stack Developer',
+    default: 'Marko Lempl — Junior Software Developer',
     template: '%s | Marko Lempl',
   },
 
   description:
-    'Junior Full-Stack Developer from Maribor, Slovenia. Building modern, high-performance web applications with React and Next.js. Open to international opportunities.',
+    'Junior Software Developer from Maribor, Slovenia. Building modern, high-performance web applications with React and Next.js. Open to international opportunities.',
 
   keywords: [
     'Marko Lempl',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://markolempl.dev',
     siteName: 'Marko Lempl — Portfolio',
-    title: 'Marko Lempl — Junior Full-Stack Developer',
+    title: 'Marko Lempl — Junior Software Developer',
     description:
       'Building modern, high-performance web applications with React and Next.js. Based in Maribor, Slovenia.',
     images: [
@@ -73,14 +73,14 @@ export const metadata: Metadata = {
         url: '/og-image.png', // Add your OG image to /public/og-image.png
         width: 1200,
         height: 630,
-        alt: 'Marko Lempl — Junior Full-Stack Developer',
+        alt: 'Marko Lempl — Junior Software Developer',
       },
     ],
   },
 
   twitter: {
     card: 'summary_large_image',
-    title: 'Marko Lempl — Junior Full-Stack Developer',
+    title: 'Marko Lempl — Junior Software Developer',
     description: 'Building modern web applications with React and Next.js. Open to international opportunities.',
     images: ['/og-image.png'],
   },
