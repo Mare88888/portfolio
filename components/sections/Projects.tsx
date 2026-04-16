@@ -40,9 +40,9 @@ const projects = [
     number: '03',
     title: 'Fitness Progress Tracker',
     description:
-      'A full-stack fitness tracking application enabling users to log workouts, track progress over time, and visualize trends via an interactive dashboard. React TypeScript frontend connected to a C#/.NET REST API backend.',
-    tags: ['React', 'TypeScript', 'C#', '.NET', 'REST API'],
-    tagColors: ['cyan', 'indigo', 'indigo', 'indigo', 'green'] as const,
+      'A full-stack fitness tracking application for logging workouts, following progress over time, and visualizing trends in an interactive dashboard. Built with a Java backend and a React, Next.js, and TypeScript web client.',
+    tags: ['Java', 'React', 'Next.js', 'TypeScript'],
+    tagColors: ['orange', 'cyan', 'cyan', 'indigo'] as const,
     status: 'In Progress',
     statusColor: 'amber',
     githubUrl: 'https://github.com/Mare88888/trainerapp',

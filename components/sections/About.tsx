@@ -97,7 +97,7 @@ export default function About() {
                 aria-hidden="true"
               />
               <span className="text-emerald-400 text-sm font-mono">
-                Open to international remote &amp; relocation roles
+                Open to international remote, relocation roles &amp; on-site roles.
               </span>
             </div>
           </AnimatedSection>

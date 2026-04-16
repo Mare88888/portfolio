@@ -24,7 +24,7 @@ const contactLinks = [
   },
   {
     label: 'LinkedIn',
-    value: 'linkedin.com/in/marko-lempl-067891ab',
+    value: 'LinkedIn/MarkoLempl',
     href: 'https://www.linkedin.com/in/marko-lempl-067891ab/',
     icon: Linkedin,
     color: '#0A66C2',
@@ -116,7 +116,7 @@ export default function Contact() {
           <SectionHeader
             label="06 // Contact"
             title="Let's Work Together"
-            subtitle="Open to international remote roles and relocation opportunities. If you have a project or position in mind — reach out."
+            subtitle="Open to international remote roles, relocation opportunities & on-site roles. If you have a project or position in mind — reach out."
           />
         </AnimatedSection>
 
@@ -191,7 +191,7 @@ export default function Contact() {
                 </p>
               </div>
               <p className="mt-1.5 ml-[18px] text-slate-500 text-xs leading-relaxed">
-                Looking for international remote roles or relocation-friendly positions. Open to full-time, contract, and freelance work.
+                Looking for international remote roles, relocation-friendly positions & on-site roles. Open to full-time or contract.
               </p>
             </div>
           </AnimatedSection>
