@@ -118,7 +118,7 @@ export default function Hero() {
         >
           I build modern, high-performance web applications with{' '}
           <span className="text-slate-200 font-medium">React</span> and{' '}
-          <span className="text-slate-200 font-medium">Next.js</span> — focused
+          <span className="text-slate-200 font-medium">Next.js</span> - focused
           on clean architecture, performance, and elegant user experiences.
         </motion.p>
 

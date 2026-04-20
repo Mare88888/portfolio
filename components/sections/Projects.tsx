@@ -10,7 +10,7 @@ const projects = [
     number: '01',
     title: 'Car Detailing Business Website',
     description:
-      'A premium dark-themed website for a local car detailing business. Features service packages with pricing tables, an image gallery, and embedded Google Maps integration. Designed and deployed with performance and conversion in mind.',
+      'Website built for a local car detailing business. Includes service packages with pricing, an image gallery, and Google Maps integration. Built for speed, clear structure, and easy booking flow.',
     tags: ['Next.js', 'TailwindCSS', 'Google Maps', 'Vercel', 'Resend'],
     tagColors: ['cyan', 'cyan', 'indigo', 'slate', 'orange'] as const,
     status: 'Live',
@@ -25,7 +25,7 @@ const projects = [
     number: '02',
     title: 'Personal Trainer Website',
     description:
-      'A modern fitness landing page built for a personal trainer, featuring a transformation photo showcase, service descriptions, client testimonials, and a frontend email subscription form. Optimized for lead generation and mobile responsiveness.',
+      'Landing page for a personal trainer with transformation photos, service details, client testimonials, and an email signup form. Designed to make it easy for visitors to get in touch.',
     tags: ['Next.js', 'TailwindCSS', 'Resend', 'Responsive'],
     tagColors: ['cyan', 'cyan', 'orange', 'slate'] as const,
     status: 'Live',
@@ -40,7 +40,7 @@ const projects = [
     number: '03',
     title: 'Fitness Progress Tracker',
     description:
-      'A full-stack fitness tracking application for logging workouts, following progress over time, and visualizing trends in an interactive dashboard. Built with a Java backend and a React, Next.js, and TypeScript web client.',
+      'Full-stack app for logging workouts, tracking progress, and viewing trends in a dashboard. Built with Java on the backend and React, Next.js, and TypeScript on the frontend.',
     tags: ['Java', 'React', 'Next.js', 'TypeScript'],
     tagColors: ['orange', 'cyan', 'cyan', 'indigo'] as const,
     status: 'In Progress',

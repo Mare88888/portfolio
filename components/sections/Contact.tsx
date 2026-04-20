@@ -116,7 +116,7 @@ export default function Contact() {
           <SectionHeader
             label="06 // Contact"
             title="Let's Work Together"
-            subtitle="Open to international remote roles, relocation opportunities & on-site roles. If you have a project or position in mind — reach out."
+            subtitle="Open to remote, relocation, and on-site roles. If you think I&apos;d be a good fit, feel free to reach out."
           />
         </AnimatedSection>
 
@@ -191,7 +191,7 @@ export default function Contact() {
                 </p>
               </div>
               <p className="mt-1.5 ml-[18px] text-slate-500 text-xs leading-relaxed">
-                Looking for international remote roles, relocation-friendly positions & on-site roles. Open to full-time or contract.
+                Open to remote, relocation, and local on-site roles. Available for full-time and contract work.
               </p>
             </div>
           </AnimatedSection>

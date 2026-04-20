@@ -73,20 +73,23 @@ export default function About() {
                 <span className="text-slate-200 font-medium">
                   modern, high-quality web applications
                 </span>{" "}
-                — the kind that load fast, feel polished, and solve real
-                problems. I care deeply about clean UI, thoughtful architecture,
-                and writing code that other developers can maintain and build
-                on.
+                that load fast, look clean, and solve real problems. I care
+                about UI details, clear structure, and code that stays easy to
+                maintain as a project grows.
               </p>
               <p>
-                Whether working on a client-facing website or a full-stack
-                application, I bring a{" "}
+                Whether I&apos;m building a client website or a full-stack app,
+                I bring a{" "}
                 <span className="text-slate-200 font-medium">
                   strong problem-solving mindset
                 </span>{" "}
                 and attention to detail to every part of the stack. I&apos;m
-                actively looking for international opportunities where I can
-                grow, contribute, and ship meaningful products.
+                looking for opportunities where I can keep improving and
+                contribute to products that people actually use.
+              </p>
+              <p>
+                Outside of coding, I&apos;m into fitness and building tools that
+                help track and improve performance.
               </p>
             </div>
 
@@ -97,7 +100,7 @@ export default function About() {
                 aria-hidden="true"
               />
               <span className="text-emerald-400 text-sm font-mono">
-                Open to international remote, relocation roles &amp; on-site roles.
+                Open to remote, relocation, and on-site roles.
               </span>
             </div>
           </AnimatedSection>
