@@ -53,7 +53,7 @@ const softSkills = [
   },
   {
     skill: 'Communication',
-    detail: 'Clear and professional — in code reviews, docs, and teams',
+    detail: 'Clear and professional - in code reviews, docs, and teams',
   },
   {
     skill: 'Adaptability',

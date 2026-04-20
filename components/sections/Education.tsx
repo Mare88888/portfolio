@@ -4,7 +4,7 @@ import { GraduationCap, MapPin, Calendar, CheckCircle2 } from 'lucide-react'
 
 const highlights = [
   'Core CS fundamentals: algorithms, data structures, and object-oriented programming',
-  'Web development — frontend architecture and modern JavaScript ecosystem',
+  'Web development - frontend architecture and modern JavaScript ecosystem',
   'Database design and SQL fundamentals',
   'Software engineering principles: design patterns, testing, and code maintainability',
   'Computer networks, operating systems, and system-level programming concepts',
@@ -63,7 +63,7 @@ export default function Education() {
 
                   {/* Institution */}
                   <p className="text-slate-300 text-lg font-medium mb-6">
-                    University of Maribor — Faculty of Electrical Engineering
+                    University of Maribor - Faculty of Electrical Engineering
                     and Computer Science (FERI)
                   </p>
 

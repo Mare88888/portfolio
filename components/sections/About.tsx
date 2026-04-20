@@ -25,7 +25,7 @@ const traits = [
     icon: Globe,
     label: "Shipping Real Products",
     description:
-      "Focused on end-to-end delivery — from concept to deployed, live product.",
+      "Focused on end-to-end delivery - from concept to deployed, live product.",
   },
 ];
 
