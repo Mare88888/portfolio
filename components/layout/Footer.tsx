@@ -42,7 +42,6 @@ export default function Footer() {
           {/* Wordmark */}
           <div className="font-display font-bold text-lg">
             <span className="text-gradient">ML</span>
-            <span className="text-slate-600 ml-1 font-mono text-sm">.dev</span>
           </div>
 
           {/* Social links */}

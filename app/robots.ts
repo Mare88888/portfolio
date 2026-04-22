@@ -1,11 +1,13 @@
 import { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
+
   return {
     rules: {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://markolempl.dev/sitemap.xml', // Update with your actual domain
+    sitemap: `${siteUrl}/sitemap.xml`,
   }
 }

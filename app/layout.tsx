@@ -30,8 +30,10 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 /* ─── SEO Metadata ───────────────────────────────────────────────────── */
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://markolempl.dev'), // Update with your actual domain
+  metadataBase: new URL(siteUrl),
 
   title: {
     default: 'Marko Lempl — Junior Software Developer',
@@ -56,14 +58,14 @@ export const metadata: Metadata = {
     'Portfolio',
   ],
 
-  authors: [{ name: 'Marko Lempl', url: 'https://markolempl.dev' }],
+  authors: [{ name: 'Marko Lempl', url: siteUrl }],
 
   creator: 'Marko Lempl',
 
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://markolempl.dev',
+    url: siteUrl,
     siteName: 'Marko Lempl — Portfolio',
     title: 'Marko Lempl — Junior Software Developer',
     description:

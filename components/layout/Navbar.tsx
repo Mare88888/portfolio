@@ -97,7 +97,6 @@ export default function Navbar() {
               aria-label="Marko Lempl — Home"
             >
               <span className="text-gradient-animated">ML</span>
-              <span className="text-slate-500 ml-1 font-mono text-sm">.dev</span>
             </a>
 
             {/* Desktop nav links */}
@@ -190,7 +189,6 @@ export default function Navbar() {
               <div className="flex items-center justify-between px-6 h-[72px] border-b border-white/[0.06]">
                 <span className="font-display font-bold text-lg text-white">
                   <span className="text-gradient">ML</span>
-                  <span className="text-slate-500 ml-1 font-mono text-sm">.dev</span>
                 </span>
                 <button
                   onClick={() => setMobileOpen(false)}
