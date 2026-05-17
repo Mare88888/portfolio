@@ -62,12 +62,14 @@ export default function Footer() {
           </ul>
 
           {/* Copyright */}
-          <p className="text-slate-600 text-sm flex items-center gap-1.5 font-mono">
+          <p className="text-slate-600 text-sm font-mono text-center sm:text-right">
             Built with{' '}
-            <span className="text-accent font-medium">Next.js</span> &amp;{' '}
-            <span className="text-cyan-600 font-medium">Tailwind</span>
-            <span className="mx-1 text-slate-700">·</span>
-            <span>© {year} Marko Lempl</span>
+            <span className="text-accent font-medium">Next.js</span>,{' '}
+            <span className="text-accent font-medium">React</span>
+            {' & '}
+            <span className="text-accent font-medium">Tailwind</span>
+            <span className="text-slate-700"> · </span>
+            © {year} Marko Lempl
           </p>
         </div>
       </div>
