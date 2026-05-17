@@ -177,7 +177,7 @@ export default function Projects() {
             <SectionHeader
               label="04 // Projects"
               title="What I've Built"
-              subtitle="A selection of projects — from real client work to personal explorations."
+              subtitle="A selection of projects - from real client work to personal explorations."
             />
             <a
               href="https://github.com/Mare88888"
