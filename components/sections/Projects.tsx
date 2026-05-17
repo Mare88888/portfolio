@@ -16,7 +16,7 @@ const projects = [
     status: 'Live',
     statusColor: 'emerald',
     githubUrl: 'https://github.com/Mare88888/car-detailing-website',
-    liveUrl: 'https://car-detailing-website-three-delta.vercel.app',
+    liveUrl: 'https://ashine.si',
     accentColor: '#22D3EE',
     gradient: 'from-cyan-500/10 to-cyan-900/5',
   },
@@ -31,7 +31,7 @@ const projects = [
     status: 'Live',
     statusColor: 'emerald',
     githubUrl: 'https://github.com/Mare88888/personal-trainer-website',
-    liveUrl: '#', // placeholder
+    liveUrl: 'https://personal-trainer-website-ten.vercel.app/',
     accentColor: '#F97316',
     gradient: 'from-orange-500/10 to-orange-900/5',
   },
