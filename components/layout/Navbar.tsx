@@ -135,8 +135,8 @@ export default function Navbar() {
             {/* Desktop CTA */}
             <div className="hidden md:flex items-center gap-3">
               <a
-                href="/Marko_Lempl_CV_english.pdf"
-                download="Marko_Lempl_CV_english.pdf"
+                href="/Marko_Lempl_CV_English.pdf"
+                download="Marko_Lempl_CV_English.pdf"
                 className="inline-flex items-center gap-2 h-9 px-4 text-sm font-medium rounded-lg border border-white/10 text-slate-300 hover:border-accent/40 hover:text-white hover:bg-accent/5 transition-all duration-200"
                 aria-label="Download CV"
               >
