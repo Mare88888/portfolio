@@ -7,7 +7,7 @@ import { Github, ExternalLink, ArrowUpRight } from 'lucide-react'
 const projects = [
   {
     id: 1,
-    number: '01',
+    image: '/ashineLogo.png',
     title: 'Car Detailing Business Website',
     description:
       'Website built for a local car detailing business. Includes service packages with pricing, an image gallery, and Google Maps integration. Built for speed, clear structure, and easy booking flow.',
@@ -22,7 +22,7 @@ const projects = [
   },
   {
     id: 2,
-    number: '02',
+    image: '/trainerLogo.png',
     title: 'Personal Trainer Website',
     description:
       'Landing page for a personal trainer with transformation photos, service details, client testimonials, and an email signup form. Designed to make it easy for visitors to get in touch.',
@@ -37,7 +37,7 @@ const projects = [
   },
   {
     id: 3,
-    number: '03',
+    image: '/loveLetter.png',
     title: 'Date With Me',
     description:
       'Interactive date-invitation app. Create a link, send it, and the other person goes through six steps: yes/no, date and time, activity, details, a message, then confirmation. Answers are stored in PostgreSQL (Neon) and the app runs on Vercel.',
@@ -70,16 +70,15 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
           className={`relative h-48 bg-gradient-to-br ${project.gradient} flex items-center justify-center overflow-hidden`}
           aria-hidden="true"
         >
-          {/* Decorative number */}
-          <span
-            className="font-display font-black select-none opacity-[0.07] leading-none"
+          {/* Decorative image */}
+          <img
+            src={project.image}
+            alt="Project Image"
+            className="w-28 h-28 object-contain select-none transition-transform duration-500 group-hover:scale-110"
             style={{
-              fontSize: 'clamp(6rem, 12vw, 9rem)',
-              color: project.accentColor,
+              filter: `drop-shadow(0 0 20px ${project.accentColor}40)`,
             }}
-          >
-            {project.number}
-          </span>
+          />
 
           {/* Subtle animated glow on hover */}
           <div
