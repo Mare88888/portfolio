@@ -88,8 +88,7 @@ export default function About() {
                 contribute to products that people actually use.
               </p>
               <p>
-                Outside of coding, I&apos;m into fitness and building tools that
-                help track and improve performance.
+                Outside of coding, I&apos;m into fitness, hiking and swimming.
               </p>
             </div>
 

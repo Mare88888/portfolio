@@ -40,7 +40,7 @@ const projects = [
     number: '03',
     title: 'Date With Me',
     description:
-      'Interactive date-invitation app. You create a link, send it, and the other person goes through six steps: yes/no, date and time, activity, details, a message, then confirmation. Answers are stored in PostgreSQL (Neon) and the app runs on Vercel. Includes a playful “No” button, dark mode, confetti at the end, and shareable links with Open Graph previews.',
+      'Interactive date-invitation app. Create a link, send it, and the other person goes through six steps: yes/no, date and time, activity, details, a message, then confirmation. Answers are stored in PostgreSQL (Neon) and the app runs on Vercel.',
     tags: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'TailwindCSS', 'Zod'],
     tagColors: ['cyan', 'indigo', 'green', 'slate', 'cyan', 'orange'] as const,
     status: 'Live',
