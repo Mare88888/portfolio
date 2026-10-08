@@ -38,17 +38,17 @@ const projects = [
   {
     id: 3,
     number: '03',
-    title: 'Fitness Progress Tracker',
+    title: 'Date With Me',
     description:
-      'Full-stack app for logging workouts, tracking progress, and viewing trends in a dashboard. Built with Java on the backend and React, Next.js, and TypeScript on the frontend.',
-    tags: ['Java', 'React', 'Next.js', 'TypeScript'],
-    tagColors: ['orange', 'cyan', 'cyan', 'indigo'] as const,
-    status: 'In Progress',
-    statusColor: 'amber',
-    githubUrl: 'https://github.com/Mare88888/trainerapp',
-    liveUrl: null,
-    accentColor: '#818CF8',
-    gradient: 'from-indigo-500/10 to-indigo-900/5',
+      'Interactive date-invitation app. You create a link, send it, and the other person goes through six steps: yes/no, date and time, activity, details, a message, then confirmation. Answers are stored in PostgreSQL (Neon) and the app runs on Vercel. Includes a playful “No” button, dark mode, confetti at the end, and shareable links with Open Graph previews.',
+    tags: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'TailwindCSS', 'Zod'],
+    tagColors: ['cyan', 'indigo', 'green', 'slate', 'cyan', 'orange'] as const,
+    status: 'Live',
+    statusColor: 'emerald',
+    githubUrl: 'https://github.com/Mare88888/AskOnDate',
+    liveUrl: 'https://ask-on-date-lac.vercel.app/',
+    accentColor: '#F472B6',
+    gradient: 'from-rose-500/10 to-rose-900/5',
   },
 ]
 
