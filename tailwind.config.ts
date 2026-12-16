@@ -30,8 +30,8 @@ const config: Config = {
 
       // Design token: font families (loaded via next/font)
       fontFamily: {
-        display: ['var(--font-syne)', 'sans-serif'],
-        sans: ['var(--font-dm-sans)', 'sans-serif'],
+        display: ['var(--font-outfit)', 'sans-serif'],
+        sans: ['var(--font-manrope)', 'sans-serif'],
         mono: ['var(--font-mono)', 'monospace'],
       },
 

@@ -21,8 +21,6 @@ const categories = [
     name: 'Backend',
     techs: [
       { name: 'C#', color: '#A179DC', bg: 'rgba(161,121,220,0.10)', abbr: 'C#' },
-      { name: '.NET', color: '#512BD4', bg: 'rgba(81,43,212,0.10)', abbr: '.N' },
-      { name: 'Node.js', color: '#3C873A', bg: 'rgba(60,135,58,0.10)', abbr: 'Nd' },
       { name: 'Java', color: '#F89820', bg: 'rgba(248,152,32,0.10)', abbr: 'Ja' },
       { name: 'Spring Boot', color: '#6DB33F', bg: 'rgba(109,179,63,0.10)', abbr: 'Sb' },
       { name: 'Kotlin', color: '#A97BFF', bg: 'rgba(169,123,255,0.10)', abbr: 'Kt' },
@@ -37,6 +35,7 @@ const categories = [
     techs: [
       { name: 'GitHub', color: '#E6EDF3', bg: 'rgba(230,237,243,0.06)', abbr: 'GH' },
       { name: 'Vercel', color: '#FFFFFF', bg: 'rgba(255,255,255,0.06)', abbr: '△' },
+      { name: 'Railway', color: '#9B6CFF', bg: 'rgba(155,108,255,0.10)', abbr: 'Ry' },
       { name: 'Docker', color: '#2496ED', bg: 'rgba(36,150,237,0.10)', abbr: 'Dk' },
     ],
   },

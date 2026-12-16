@@ -1,23 +1,23 @@
 import type { Metadata, Viewport } from 'next'
-import { Syne, DM_Sans, JetBrains_Mono } from 'next/font/google'
+import { Outfit, Manrope, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 
 /* ─── Font Configuration ─────────────────────────────────────────────── */
-// Display font: Syne — geometric, modern, distinctive
-const syne = Syne({
+// Display font: Outfit — geometric, tighter than Syne, used for headings
+const outfit = Outfit({
   subsets: ['latin'],
-  variable: '--font-syne',
+  variable: '--font-outfit',
   weight: ['400', '500', '600', '700', '800'],
   display: 'swap',
 })
 
-// Body font: DM Sans — clean, professional, highly readable
-const dmSans = DM_Sans({
+// Body font: Manrope — readable, slightly more character than a system sans
+const manrope = Manrope({
   subsets: ['latin'],
-  variable: '--font-dm-sans',
-  weight: ['300', '400', '500', '600'],
+  variable: '--font-manrope',
+  weight: ['400', '500', '600', '700'],
   display: 'swap',
 })
 
@@ -122,7 +122,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${syne.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}
+      className={`${outfit.variable} ${manrope.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
       <body className="bg-dark-bg text-slate-100 font-sans antialiased">
