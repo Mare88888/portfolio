@@ -24,6 +24,7 @@ const categories = [
       { name: '.NET', color: '#512BD4', bg: 'rgba(81,43,212,0.10)', abbr: '.N' },
       { name: 'Node.js', color: '#3C873A', bg: 'rgba(60,135,58,0.10)', abbr: 'Nd' },
       { name: 'Java', color: '#F89820', bg: 'rgba(248,152,32,0.10)', abbr: 'Ja' },
+      { name: 'Spring Boot', color: '#6DB33F', bg: 'rgba(109,179,63,0.10)', abbr: 'Sb' },
       { name: 'Kotlin', color: '#A97BFF', bg: 'rgba(169,123,255,0.10)', abbr: 'Kt' },
       { name: 'Python', color: '#3776AB', bg: 'rgba(55,118,171,0.10)', abbr: 'Py' },
       { name: 'PostgreSQL', color: '#336791', bg: 'rgba(51,103,145,0.10)', abbr: 'Pg' },

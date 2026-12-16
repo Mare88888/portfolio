@@ -66,8 +66,8 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: siteUrl,
-    siteName: 'Marko Lempl — Portfolio',
-    title: 'Marko Lempl — Junior Software Developer',
+    siteName: 'Marko Lempl - Portfolio',
+    title: 'Marko Lempl - Junior Software Developer',
     description:
       'Building modern, high-performance web applications with React and Next.js. Based in Maribor, Slovenia.',
     images: [
@@ -75,14 +75,14 @@ export const metadata: Metadata = {
         url: '/og-image.png', // Add your OG image to /public/og-image.png
         width: 1200,
         height: 630,
-        alt: 'Marko Lempl — Junior Software Developer',
+        alt: 'Marko Lempl - Junior Software Developer',
       },
     ],
   },
 
   twitter: {
     card: 'summary_large_image',
-    title: 'Marko Lempl — Junior Software Developer',
+    title: 'Marko Lempl - Junior Software Developer',
     description: 'Building modern web applications with React and Next.js. Open to international opportunities.',
     images: ['/og-image.png'],
   },

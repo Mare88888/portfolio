@@ -82,7 +82,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-slate-200 font-medium text-sm">Response time</p>
-                  <p className="text-slate-500 text-xs">Usually within 1–2 business days</p>
+                  <p className="text-slate-500 text-xs">Usually within 1-2 business days</p>
                 </div>
               </div>
             </div>

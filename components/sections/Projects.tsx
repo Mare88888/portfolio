@@ -10,9 +10,9 @@ const projects = [
     image: '/ashineLogo.png',
     title: 'Car Detailing Business Website',
     description:
-      'Website built for a local car detailing business. Includes service packages with pricing, an image gallery, and Google Maps integration. Built for speed, clear structure, and easy booking flow.',
-    tags: ['Next.js', 'TailwindCSS', 'Google Maps', 'Vercel', 'Resend'],
-    tagColors: ['cyan', 'cyan', 'indigo', 'slate', 'orange'] as const,
+      'Website for a local car detailing business, with a Java Spring Boot backend and PostgreSQL. Includes service packages with pricing, an image gallery, Google Maps, and a booking flow. Built for speed and a clear structure.',
+    tags: ['Next.js', 'Java', 'Spring Boot', 'PostgreSQL', 'TailwindCSS', 'Vercel'],
+    tagColors: ['cyan', 'orange', 'green', 'slate', 'cyan', 'slate'] as const,
     status: 'Live',
     statusColor: 'emerald',
     githubUrl: 'https://github.com/Mare88888/car-detailing-website',
